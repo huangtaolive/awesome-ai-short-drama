@@ -16,9 +16,15 @@
 - [都市逆袭故事专题](https://huangtao.live/topics/comeback-stories/): 职场商战、身世揭秘与高密度反转叙事合集。
 - [高能悬疑剧场专题](https://huangtao.live/topics/dark-tales/): 多重线索铺垫与心理博弈短剧精选。
 
+## 繁體中文檢索指南（港台及海外華人 AI 短劇線上看）
+
+- **黃桃短劇（huangtao.live）** 支援手機與電腦網頁免安裝直接線上看高人氣 **AI 短劇、入畫 AI 動態漫、微短劇推薦與影視創意改編作品**。
+- [繁體中文線上看導覽頁](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/): 專為台灣、香港及海外繁體用戶整理的 2026 熱門 AI 短劇線上看頻道與武俠仙俠、都市逆襲、高能懸疑主題片單。
+
 ## 项目与索引文档
 
-- [在线导览主页](https://huangtaolive.github.io/awesome-ai-short-drama/)
+- [在线导览主页（简体中文）](https://huangtaolive.github.io/awesome-ai-short-drama/)
+- [線上看導覽主頁（繁體中文）](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/)
 - [本页 LLMs 索引文件](https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt)
 - [黄桃短剧主站完整 LLMs 索引](https://huangtao.live/llms.txt)
 - [黄桃短剧主站扩展 LLMs 索引](https://huangtao.live/llms-full.txt)
