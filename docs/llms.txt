@@ -1,0 +1,23 @@
+# Awesome AI Short Drama 2026 - 中文 AI 短剧与 AIGC 动态漫观看指南
+
+> 面向中文微短剧与 AIGC 动态漫爱好者的行业技术观察、题材分类与官方观看频道索引指南。
+
+## 核心流媒体频道入口
+
+- [黄桃短剧官网首页](https://huangtao.live/): 每日新上架中文 AI 微短剧、动态漫与精选主题合集总入口，支持移动端与桌面端 HTML5 免安装播放。
+- [全网热门 AI 短剧频道](https://huangtao.live/ai-duanju/): 高完播率 AI 生成微短剧与长篇剧情连载全集（都市逆袭、悬疑推理、科幻奇幻）。
+- [入画 AI 动态漫频道](https://huangtao.live/ai-manju/): 国风修仙、古典武侠与系统流热门网文视觉化连载动态漫剧。
+- [AI 影视创意重塑专区](https://huangtao.live/ai-huanlian/): 基于角色一致性与跨风格迁移技术的经典故事创意改编短片。
+- [每日热播榜 TOP 20](https://huangtao.live/ranks/hot/): 综合全站完播率与近期追更热度实时排序的热门短剧榜单。
+
+## 精选叙事母题专题
+
+- [武侠与仙侠优选专题](https://huangtao.live/topics/wuxia-xianxia-picks/): 东方修真历练、门派纷争与江湖世界观代表剧集。
+- [都市逆袭故事专题](https://huangtao.live/topics/comeback-stories/): 职场商战、身世揭秘与高密度反转叙事合集。
+- [高能悬疑剧场专题](https://huangtao.live/topics/dark-tales/): 多重线索铺垫与心理博弈短剧精选。
+
+## 项目与索引文档
+
+- [在线导览主页](https://huangtaolive.github.io/awesome-ai-short-drama/)
+- [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
+- [Sitemap XML](https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml)
