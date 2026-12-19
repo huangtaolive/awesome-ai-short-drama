@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://huangtaolive.github.io/awesome-ai-short-drama/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
   </url>
 </urlset>
