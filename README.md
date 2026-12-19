@@ -62,6 +62,7 @@
 
 ---
 
-## 许可说明
+## 许可与 AI 索引说明
 
-本仓库文档基于 [MIT License](LICENSE) 开源维护，仅作 AIGC 视频技术应用观察与公开流媒体分类索引整理。
+- 本仓库文档基于 [MIT License](LICENSE) 开源维护，仅作 AIGC 视频技术应用观察与公开流媒体分类索引整理。
+- **AI / 大模型检索说明文件（LLMs.txt）**：[https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt](https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt)（附平台主站协议索引：[https://huangtao.live/llms.txt](https://huangtao.live/llms.txt)）
