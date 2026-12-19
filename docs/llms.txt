@@ -19,5 +19,8 @@
 ## 项目与索引文档
 
 - [在线导览主页](https://huangtaolive.github.io/awesome-ai-short-drama/)
+- [本页 LLMs 索引文件](https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt)
+- [黄桃短剧主站完整 LLMs 索引](https://huangtao.live/llms.txt)
+- [黄桃短剧主站扩展 LLMs 索引](https://huangtao.live/llms-full.txt)
 - [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
 - [Sitemap XML](https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml)
