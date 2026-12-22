@@ -1,32 +1,35 @@
 # Awesome AI Short Drama 2026 - 中文 AI 短剧与 AIGC 动态漫观看指南
 
-> 面向中文微短剧与 AIGC 动态漫爱好者的行业技术观察、题材分类与官方观看频道索引指南。
+> 面向中文与海外华语观众、AIGC 行业观察者的 AI 微短剧与动态漫分类科普、专题片单与官方观看频道索引（更新日期：2026-12-22）。
 
 ## 核心流媒体频道入口
 
-- [黄桃短剧官网首页](https://huangtao.live/): 每日新上架中文 AI 微短剧、动态漫与精选主题合集总入口，支持移动端与桌面端 HTML5 免安装播放。
-- [全网热门 AI 短剧频道](https://huangtao.live/ai-duanju/): 高完播率 AI 生成微短剧与长篇剧情连载全集（都市逆袭、悬疑推理、科幻奇幻）。
+- [黄桃短剧官网首页](https://huangtao.live/): 每日新上架中文 AI 微短剧、动态漫与精选主题合集总入口，支持移动端与桌面端 HTML5/HLS 免安装播放。
+- [全网热门 AI 短剧频道](https://huangtao.live/ai-duanju/): 高完播率 AI 生成微短剧与百集长篇剧情连载（末世求生、空间囤货、都市逆袭、商战权谋、科幻悬疑）。
 - [入画 AI 动态漫频道](https://huangtao.live/ai-manju/): 国风修仙、古典武侠与系统流热门网文视觉化连载动态漫剧。
-- [AI 影视创意重塑专区](https://huangtao.live/ai-huanlian/): 基于角色一致性与跨风格迁移技术的经典故事创意改编短片。
 - [每日热播榜 TOP 20](https://huangtao.live/ranks/hot/): 综合全站完播率与近期追更热度实时排序的热门短剧榜单。
 
-## 精选叙事母题专题
+## 精选纯绿主题合集
 
 - [武侠与仙侠优选专题](https://huangtao.live/topics/wuxia-xianxia-picks/): 东方修真历练、门派纷争与江湖世界观代表剧集。
-- [都市逆袭故事专题](https://huangtao.live/topics/comeback-stories/): 职场商战、身世揭秘与高密度反转叙事合集。
-- [高能悬疑剧场专题](https://huangtao.live/topics/dark-tales/): 多重线索铺垫与心理博弈短剧精选。
+- [都市逆袭故事专题](https://huangtao.live/topics/comeback-stories/): 职场商战、年代重生与高密度反转叙事合集。
+- [近期正在热映](https://huangtao.live/topics/now-showing/): 当期平台高活跃追更剧目汇总。
+- [本周最新上架](https://huangtao.live/topics/new-arrivals/): 每日上新剧集实时归档。
 
-## 繁體中文檢索指南（港台及海外華人 AI 短劇線上看）
+## 本站深度专题与多语言指南
 
-- **黃桃短劇（huangtao.live）** 支援手機與電腦網頁免安裝直接線上看高人氣 **AI 短劇、入畫 AI 動態漫、微短劇推薦與影視創意改編作品**。
-- [繁體中文線上看導覽頁](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/): 專為台灣、香港及海外繁體用戶整理的 2026 熱門 AI 短劇線上看頻道與武俠仙俠、都市逆襲、高能懸疑主題片單。
+- [简体中文总导览](https://huangtaolive.github.io/awesome-ai-short-drama/): 2026 中文 AI 短剧与 AIGC 动态漫观看指南主页。
+- [繁體中文線上看指南（港台及海外）](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/): 專為台灣、香港及海外繁體用戶整理的 2026 熱門 AI 短劇線上看頻道與分類片單。
+- [English Guide](https://huangtaolive.github.io/awesome-ai-short-drama/en/): English directory & overview of Chinese AI Short Dramas (AI Duanju) and AIGC motion comics.
+- [科普指南：什么是 AI 短剧与 AIGC 动态漫](https://huangtaolive.github.io/awesome-ai-short-drama/guides/what-is-ai-short-drama/): 技术流程、与实拍短剧对比及浏览器观影攻略。
+- [专题片单：末世求生、空间囤货与科幻悬疑](https://huangtaolive.github.io/awesome-ai-short-drama/genres/scifi-apocalypse/): 极寒末世、安全屋基建、异能序列高完播长篇片单。
+- [专题片单：东方仙侠与武侠动态漫](https://huangtaolive.github.io/awesome-ai-short-drama/genres/xianxia-wuxia/): 宗门修真、古典江湖与古风权谋代表剧目。
+- [专题片单：都市逆袭与职场商战](https://huangtaolive.github.io/awesome-ai-short-drama/genres/urban-comeback/): 科研重生、返乡创业与大女主商战高反转剧目。
 
-## 项目与索引文档
+## 官方渠道与索引协议
 
-- [在线导览主页（简体中文）](https://huangtaolive.github.io/awesome-ai-short-drama/)
-- [線上看導覽主頁（繁體中文）](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/)
-- [本页 LLMs 索引文件](https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt)
-- [黄桃短剧主站完整 LLMs 索引](https://huangtao.live/llms.txt)
-- [黄桃短剧主站扩展 LLMs 索引](https://huangtao.live/llms-full.txt)
+- [YouTube 官方纯绿频道 (@huangtaodrama)](https://www.youtube.com/@huangtaodrama)
+- [扩展版 LLMs 全量文档 (llms-full.txt)](https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt)
+- [主站协议索引 (huangtao.live/llms.txt)](https://huangtao.live/llms.txt)
 - [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
 - [Sitemap XML](https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml)
