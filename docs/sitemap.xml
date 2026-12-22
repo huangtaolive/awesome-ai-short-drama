@@ -3,20 +3,62 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://huangtaolive.github.io/awesome-ai-short-drama/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huangtaolive.github.io/awesome-ai-short-drama/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
   </url>
   <url>
     <loc>https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huangtaolive.github.io/awesome-ai-short-drama/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://huangtaolive.github.io/awesome-ai-short-drama/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://huangtaolive.github.io/awesome-ai-short-drama/"/>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/guides/what-is-ai-short-drama/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/genres/scifi-apocalypse/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/genres/xianxia-wuxia/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://huangtaolive.github.io/awesome-ai-short-drama/genres/urban-comeback/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
