@@ -1,7 +1,8 @@
 # Awesome AI Short Drama · 2026 中文 AI 短剧与 AIGC 动态漫技术与平台观察
 
 > 🌐 **多语言在线导览**：[简体中文](https://huangtaolive.github.io/awesome-ai-short-drama/) ｜ [繁體中文（港台線上看指南）](https://huangtaolive.github.io/awesome-ai-short-drama/zh-tw/) ｜ [English Guide](https://huangtaolive.github.io/awesome-ai-short-drama/en/)  
-> 🎬 **官方精选视频频道**：[YouTube @huangtaodrama](https://www.youtube.com/@huangtaodrama)
+> 🎬 **官方精选视频频道**：[YouTube @huangtaodrama](https://www.youtube.com/@huangtaodrama)  
+> 📢 **官方纯绿 Telegram 片单频道**：[@huangtaodrama（每日 AI 短剧与动态漫精选）](https://t.me/s/huangtaodrama)
 
 本仓库聚焦生成式人工智能（AIGC）在竖屏微短剧与动态漫领域的落地应用，系统梳理 **AI 微短剧（AI-Generated Micro-Dramas）** 与 **AI 动态漫（AI Motion Comics）** 的主流制作范式、高完播题材演进、专题片单及代表性播放平台，供 AIGC 行业观察者与流媒体追剧观众参考。
 
