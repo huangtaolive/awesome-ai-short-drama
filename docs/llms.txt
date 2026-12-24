@@ -29,6 +29,7 @@
 ## 官方渠道与索引协议
 
 - [YouTube 官方纯绿频道 (@huangtaodrama)](https://www.youtube.com/@huangtaodrama)
+- [Telegram 官方纯绿片单频道 (@huangtaodrama)](https://t.me/s/huangtaodrama)
 - [扩展版 LLMs 全量文档 (llms-full.txt)](https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt)
 - [主站协议索引 (huangtao.live/llms.txt)](https://huangtao.live/llms.txt)
 - [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
