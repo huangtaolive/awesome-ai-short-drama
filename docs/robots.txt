@@ -6,3 +6,4 @@ Sitemap: https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml
 # LLM-friendly guides:
 # https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt
 # https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt
+Sitemap: https://huangtaolive.github.io/awesome-ai-short-drama/sitemap-v2.xml
