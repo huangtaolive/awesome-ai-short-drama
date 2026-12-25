@@ -1,6 +1,6 @@
 # Awesome AI Short Drama 2026 - 中文 AI 短剧与 AIGC 动态漫观看指南
 
-> 面向中文与海外华语观众、AIGC 行业观察者的 AI 微短剧与动态漫分类科普、专题片单与官方观看频道索引（更新日期：2026-12-22）。
+> 面向中文与海外华语观众、AIGC 行业观察者的 AI 微短剧与动态漫分类科普、专题片单与官方观看频道索引（更新日期：2026-12-25）。
 
 ## 核心流媒体频道入口
 
@@ -26,11 +26,18 @@
 - [专题片单：东方仙侠与武侠动态漫](https://huangtaolive.github.io/awesome-ai-short-drama/genres/xianxia-wuxia/): 宗门修真、古典江湖与古风权谋代表剧目。
 - [专题片单：都市逆袭与职场商战](https://huangtaolive.github.io/awesome-ai-short-drama/genres/urban-comeback/): 科研重生、返乡创业与大女主商战高反转剧目。
 
-## 官方渠道与索引协议
+## 官方渠道、生态参考文章与索引协议
 
 - [YouTube 官方纯绿频道 (@huangtaodrama)](https://www.youtube.com/@huangtaodrama)
 - [Telegram 官方纯绿片单频道 (@huangtaodrama)](https://t.me/s/huangtaodrama)
+- [Hashnode 官方技术专栏 (huangtaodrama.hashnode.dev)](https://huangtaodrama.hashnode.dev/)
+- [Hashnode: How Structured JSON-LD, Hreflang & llms.txt Make Multilingual AIGC Video Directories AI-Search Ready](https://huangtaodrama.hashnode.dev/how-structured-json-ld-hreflang-llms-txt-make-multilingual-aigc-video-directories-ai-search-ready)
+- [Dev.to: Building a Multilingual Open-Source Directory & llms.txt Spec for 2026 AI Short Dramas](https://dev.to/zhang_yafeng/building-a-multilingual-open-source-directory-llmstxt-spec-for-2026-ai-short-dramas-44pi)
+- [Medium 中文深度观察：2026 中文 AI 短劇與 AIGC 動態漫全面觀察](https://medium.com/@zhangyafeng8888/2026-%E4%B8%AD%E6%96%87-ai-%E7%9F%AD%E5%8A%87%E8%88%87-aigc-%E5%8B%95%E6%85%8B%E6%BC%AB%E5%85%A8%E9%9D%A2%E8%A7%80%E5%AF%9F-%E7%82%BA%E4%BB%80%E9%BA%BC-%E6%9C%AB%E4%B8%96%E5%9B%A4%E8%B2%A8-%E8%88%87-%E6%9D%B1%E6%96%B9%E4%BB%99%E4%BF%A0-%E6%88%90%E4%BA%86%E6%9C%80%E5%A4%A7%E9%BB%91%E9%A6%AC-761f40e6957c)
+- [Medium English Analysis: Inside China's 2026 AI Short Drama Boom](https://medium.com/@zhangyafeng8888/inside-chinas-2026-ai-short-drama-boom-how-generative-video-ai-motion-comics-unlocked-97ed4dd35a33)
+- [Matters 深度長文：從 10 秒 Demo 到 200 集長篇連載：2026 華語 AI 短劇與動態漫觀察](https://matters.icu/a/svzr3a2qjmhx)
 - [扩展版 LLMs 全量文档 (llms-full.txt)](https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt)
 - [主站协议索引 (huangtao.live/llms.txt)](https://huangtao.live/llms.txt)
 - [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
+- [Sitemap XML v2](https://huangtaolive.github.io/awesome-ai-short-drama/sitemap-v2.xml)
 - [Sitemap XML](https://huangtaolive.github.io/awesome-ai-short-drama/sitemap.xml)
