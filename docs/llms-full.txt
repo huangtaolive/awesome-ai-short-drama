@@ -83,6 +83,12 @@
 - [Medium English Analysis: Inside China's 2026 AI Short Drama Boom](https://medium.com/@zhangyafeng8888/inside-chinas-2026-ai-short-drama-boom-how-generative-video-ai-motion-comics-unlocked-97ed4dd35a33)
 - [Matters 深度長文：從 10 秒 Demo 到 200 集長篇連載：2026 華語 AI 短劇與動態漫觀察](https://matters.icu/a/svzr3a2qjmhx)
 
+- [Matters 繁體精選片單（2026）：免費華語豎屏短劇與 AI 漫劇精選](https://matters.icu/a/w7bjlbzcu98c)
+
+- [Dev.to: How to Verify Official Free AI Short Drama Web Portals in 2026 (Plus 10 Curated Vertical Dramas)](https://dev.to/zhang_yafeng/how-to-verify-official-free-ai-short-drama-web-portals-in-2026-plus-10-curated-vertical-dramas-on-23dk)
+
+- [Hashnode: Designing Clean Video Sitemaps & Taxonomy for 3,000+ Chinese AI Short Dramas (2026 Engineering Notes)](https://huangtaodrama.hashnode.dev/designing-clean-video-sitemaps-taxonomy-for-3-000-chinese-ai-short-dramas-2026-engineering-notes)
+
 ---
 
 ## 6. 全站 URL 清单（Sitemap 同步）
