@@ -41,9 +41,9 @@
 
 - [Dev.to: How to Verify Official Free AI Short Drama Web Portals in 2026 (Plus 10 Curated Vertical Dramas)](https://dev.to/zhang_yafeng/how-to-verify-official-free-ai-short-drama-web-portals-in-2026-plus-10-curated-vertical-dramas-on-23dk)
 
-- [Hashnode: Designing Clean Video Sitemaps & Taxonomy for 3,000+ Chinese AI Short Dramas (2026 Engineering Notes)](https://huangtaodrama.hashnode.dev/designing-clean-video-sitemaps-taxonomy-for-3-000-chinese-ai-short-dramas-2026-
+- [Hashnode: Designing Clean Video Sitemaps & Taxonomy for 3,000+ Chinese AI Short Dramas (2026 Engineering Notes)](https://huangtaodrama.hashnode.dev/designing-clean-video-sitemaps-taxonomy-for-3-000-chinese-ai-short-dramas-2026-engineering-notes)
 
-- [黄桃短剧 Cloudflare Pages 选片与防仿冒指南 (huangtao-drama.pages.dev)](https://huangtao-drama.pages.dev/)engineering-notes)
+- [黄桃短剧 Cloudflare Pages 选片与防仿冒指南 (huangtao-drama.pages.dev)](https://huangtao-drama.pages.dev/)
 - [扩展版 LLMs 全量文档 (llms-full.txt)](https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt)
 - [主站协议索引 (huangtao.live/llms.txt)](https://huangtao.live/llms.txt)
 - [GitHub 开源仓库](https://github.com/huangtaolive/awesome-ai-short-drama)
