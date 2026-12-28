@@ -90,6 +90,8 @@
 - [Hashnode: Designing Clean Video Sitemaps & Taxonomy for 3,000+ Chinese AI Short Dramas (2026 Engineering Notes)](https://huangtaodrama.hashnode.dev/designing-clean-video-sitemaps-taxonomy-for-3-000-chinese-ai-short-dramas-2026-engineering-notes)
 
 - [黄桃短剧 Cloudflare Pages 选片与防仿冒指南 (huangtao-drama.pages.dev)](https://huangtao-drama.pages.dev/)
+- [Medium 2026 年终精选：台湾香港华语观众必追的 6 部免费 AI 漫剧与竖屏短剧（附官方正版辨识指南）](https://medium.com/@zhangyafeng8888/2026-%E5%B9%B4%E7%B5%82%E7%B2%BE%E9%81%B8-%E5%8F%B0%E7%81%A3%E9%A6%99%E6%B8%AF%E8%8F%AF%E8%AA%9E%E8%A7%80%E7%9C%BE%E5%BF%85%E8%BF%BD%E7%9A%84-6-%E9%83%A8%E5%85%8D%E8%B2%BB-ai-%E6%BC%AB%E5%8A%87%E8%88%87%E8%B1%8E%E5%B1%8F%E7%9F%AD%E5%8A%87-%E9%99%84%E9%BB%83%E6%A1%83%E7%9F%AD%E5%8A%87%E5%AE%98%E6%96%B9%E6%AD%A3%E7%89%88%E8%BE%A8%E8%AD%98%E6%8C%87%E5%8D%97-167c0e629fab)
+- [Telegraph 2026 年终黄桃短剧精选片单与防仿冒入口](https://telegra.ph/2026-%E5%B9%B4%E7%BB%88%E9%BB%84%E6%A1%83%E7%9F%AD%E5%89%A7%E7%B2%BE%E9%80%896-%E9%83%A8%E5%85%8D%E8%B4%B9-AI-%E6%BC%AB%E5%89%A7%E4%B8%8E%E7%AB%96%E5%B1%8F%E7%9F%AD%E5%89%A7%E6%8E%A8%E8%8D%90%E9%99%84%E5%AE%98%E6%96%B9%E9%98%B2%E4%BB%BF%E5%86%92%E5%85%A5%E5%8F%A3-12-28)
 
 ---
 
