@@ -1,6 +1,6 @@
 # Awesome AI Short Drama 2026 - 中文 AI 短剧与 AIGC 动态漫观看指南
 
-> 面向中文与海外华语观众、AIGC 行业观察者的 AI 微短剧与动态漫分类科普、专题片单与官方观看频道索引（更新日期：2026-12-29）。
+> 面向中文与海外华语观众、AIGC 行业观察者的 AI 微短剧与动态漫分类科普、专题片单与官方观看频道索引（更新日期：2026-12-30）。
 
 ## 核心流媒体频道入口
 
@@ -30,6 +30,8 @@
 
 - [YouTube 官方纯绿频道 (@huangtaodrama)](https://www.youtube.com/@huangtaodrama)
 - [Telegram 官方纯绿片单频道 (@huangtaodrama)](https://t.me/s/huangtaodrama)
+- [Facebook 官方纯绿公共主页 (@huangtaodrama)](https://www.facebook.com/huangtaodrama/)
+- [Instagram 官方纯绿账号 (@huangtaodrama)](https://www.instagram.com/huangtaodrama/)
 - [Hashnode 官方技术专栏 (huangtaodrama.hashnode.dev)](https://huangtaodrama.hashnode.dev/)
 - [Hashnode: How Structured JSON-LD, Hreflang & llms.txt Make Multilingual AIGC Video Directories AI-Search Ready](https://huangtaodrama.hashnode.dev/how-structured-json-ld-hreflang-llms-txt-make-multilingual-aigc-video-directories-ai-search-ready)
 - [Dev.to: Building a Multilingual Open-Source Directory & llms.txt Spec for 2026 AI Short Dramas](https://dev.to/zhang_yafeng/building-a-multilingual-open-source-directory-llmstxt-spec-for-2026-ai-short-dramas-44pi)
