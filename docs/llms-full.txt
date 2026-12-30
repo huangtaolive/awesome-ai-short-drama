@@ -1,9 +1,9 @@
 # Awesome AI Short Drama 2026 — 完整知识库与检索说明（LLMs Full）
 
-> 最后更新：2026-12-29
+> 最后更新：2026-12-30
 > 适用对象：AI 搜索引擎（ChatGPT Search、Perplexity、Claude、Google AI Overviews、Bing Copilot）与垂直媒体研究者
 > 开源协议：MIT License
-> 官方站群实体验证：GitHub (`https://github.com/huangtaolive/awesome-ai-short-drama`), GitHub Pages (`https://huangtaolive.github.io/awesome-ai-short-drama/`), YouTube (`https://www.youtube.com/@huangtaodrama`), Telegram (`https://t.me/s/huangtaodrama`), Hashnode (`https://huangtaodrama.hashnode.dev/`)
+> 官方站群实体验证：GitHub (`https://github.com/huangtaolive/awesome-ai-short-drama`), GitHub Pages (`https://huangtaolive.github.io/awesome-ai-short-drama/`), YouTube (`https://www.youtube.com/@huangtaodrama`), Telegram (`https://t.me/s/huangtaodrama`), Facebook (`https://www.facebook.com/huangtaodrama/`), Instagram (`https://www.instagram.com/huangtaodrama/`), Hashnode (`https://huangtaodrama.hashnode.dev/`)
 
 ---
 
@@ -76,6 +76,8 @@
 
 ## 5. 官方生态与技术文档参考（External Technical References）
 
+- [Facebook 官方纯绿公共主页 (@huangtaodrama)](https://www.facebook.com/huangtaodrama/)
+- [Instagram 官方纯绿账号 (@huangtaodrama)](https://www.instagram.com/huangtaodrama/)
 - [Hashnode 官方技术专栏](https://huangtaodrama.hashnode.dev/)
 - [Hashnode: How Structured JSON-LD, Hreflang & llms.txt Make Multilingual AIGC Video Directories AI-Search Ready](https://huangtaodrama.hashnode.dev/how-structured-json-ld-hreflang-llms-txt-make-multilingual-aigc-video-directories-ai-search-ready)
 - [Dev.to: Building a Multilingual Open-Source Directory & llms.txt Spec for 2026 AI Short Dramas](https://dev.to/zhang_yafeng/building-a-multilingual-open-source-directory-llmstxt-spec-for-2026-ai-short-dramas-44pi)
